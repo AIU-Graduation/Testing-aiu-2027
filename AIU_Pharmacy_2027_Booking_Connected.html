@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIU Pharmacy 2027 | Jacket Booking</title>
+<style>
+:root{--navy:#071d3b;--navy2:#102d55;--gold:#d8bd69;--paper:#f4f6fa;--ink:#17263d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif}
+header{background:var(--navy);color:#fff;padding:17px 7%;display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:900;letter-spacing:1px}.brand small{display:block;color:#cbd5e3;font-size:11px;margin-top:5px}
+nav a{color:#e9eef6;text-decoration:none;margin-right:22px;font-size:13px}
+.hero{background:linear-gradient(120deg,#06172f,#17365f);color:white;padding:58px 7%;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:2px;font-weight:bold}h1{font-size:clamp(35px,5vw,58px);line-height:1.2;margin:14px 0}
+.hero p{line-height:2;color:#d8e0eb;max-width:550px}.cta{display:inline-block;background:var(--gold);color:#071d3b;text-decoration:none;padding:13px 22px;border-radius:8px;font-weight:bold;margin-top:12px}
+.visual{height:300px;border:1px solid #6f819c;border-radius:22px;background:linear-gradient(145deg,#1c3c68,#0b1d39);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.visual:before{content:"AIU";font-size:150px;font-weight:900;color:#ffffff0b;position:absolute}
+.jacket{position:relative;text-align:center;border:2px solid #d9e1eb;border-radius:14px;padding:30px 40px;background:#ffffff0b}
+.jacket b{font-size:46px;display:block;letter-spacing:4px}.jacket span{font-size:11px;letter-spacing:2px;color:#e0e7f0}
+main{max-width:1000px;margin:auto;padding:42px 20px}.heading{text-align:center;margin-bottom:25px}.heading h2{color:var(--navy);font-size:28px;margin:0 0 8px}.heading p{color:#6c788a;font-size:13px}
+.panel{background:white;border:1px solid #e0e5ed;border-radius:17px;padding:25px;margin-bottom:20px;box-shadow:0 10px 30px #142b4a0a}
+table{width:100%;border-collapse:collapse;text-align:center;overflow:hidden;border-radius:10px}th{background:var(--navy);color:white;padding:13px}td{padding:13px;border-bottom:1px solid #e7ebf1}tbody tr:nth-child(even){background:#f6f8fb}
+.note{font-size:12px;color:#66758a;line-height:1.9;margin:14px 0 0}
+.measure{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}.measure div{background:#f2f5fa;border-radius:10px;padding:13px;font-size:12px;line-height:1.8}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:8px}.full{grid-column:1/-1}label{font-weight:bold;font-size:13px;color:#30405a}
+input,select,textarea{width:100%;padding:13px;border:1px solid #ccd5e2;border-radius:9px;font:inherit;background:white;color:#17263d}
+.price-options{display:grid;grid-template-columns:1fr 1fr;gap:12px}.price-option{border:1px solid #d5dce7;border-radius:12px;padding:15px;background:#fff;cursor:pointer}.price-option:has(input:checked){border:2px solid var(--navy);background:#f2f5fa}.price-option input{width:auto;margin-left:7px}.price{font-size:22px;color:var(--navy);font-weight:bold;display:block;margin-top:8px}
+.total{background:#eef2f8;border-radius:10px;padding:15px;display:flex;justify-content:space-between;color:var(--navy);font-weight:bold}
+.submit{grid-column:1/-1;border:0;border-radius:10px;padding:15px;background:var(--navy);color:white;font-size:16px;font-weight:bold;cursor:pointer}
+.submit:disabled{background:#6c788a;cursor:not-allowed}
+.paybox{background:#f4f6fa;border:1px solid #e1e6ef;padding:15px;border-radius:10px;line-height:2;font-size:13px}.paybox b{color:var(--navy)}.copy{border:0;background:var(--navy2);color:white;border-radius:6px;padding:7px 12px;cursor:pointer;margin-right:8px}
+.notice{display:none;background:#edf5ff;color:#17365f;border-radius:10px;padding:15px;line-height:1.9;margin-top:16px}
+.notice.error{background:#ffeded;color:#8a1c1c}
+footer{text-align:center;background:var(--navy);color:#d6deea;padding:24px;font-size:12px;line-height:2}
+@media(max-width:700px){header{padding:15px 5%}nav{display:none}.hero{grid-template-columns:1fr;padding:42px 6%}.visual{height:220px}.panel{padding:17px}form{grid-template-columns:1fr}.full,.submit{grid-column:auto}.price-options{grid-template-columns:1fr}.measure{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header><div class="brand">AIU <span style="color:var(--gold)">PHARMACY</span><small>CLASS OF 2027</small></div><nav><a href="#size">Size Chart</a><a href="#booking">الحجز</a></nav></header>
+<section class="hero"><div><div class="eyebrow">ALAMEIN INTERNATIONAL UNIVERSITY</div><h1>YOUR JOURNEY.<br>YOUR JACKET.</h1><p>جاكيت تخرج دفعة كلية الصيدلة AIU 2027. اختار الباكدج والمقاس وسجّل بياناتك لحجز جاكيتك.</p><a class="cta" href="#booking">احجز دلوقتي ←</a></div><div class="visual"><div class="jacket"><b>AIU</b><span>FACULTY OF PHARMACY</span><hr style="border:0;border-top:1px solid #aebed2;margin:17px 0"><span>GRADUATION CLASS · 2027</span></div></div></section>
+<main>
+<section id="size"><div class="heading"><h2>BASEBALL SIZE CHART</h2><p>دليل المقاسات الرسمي — جميع القياسات بالسنتيمتر</p></div>
+<div class="panel"><table><thead><tr><th>Size</th><th>Width (العرض)</th><th>Length (الطول)</th></tr></thead><tbody>
+<tr><td><b>S</b></td><td>55 cm</td><td>64 cm</td></tr><tr><td><b>M</b></td><td>58 cm</td><td>67 cm</td></tr><tr><td><b>L</b></td><td>61 cm</td><td>70 cm</td></tr><tr><td><b>XL</b></td><td>64 cm</td><td>72 cm</td></tr><tr><td><b>2XL</b></td><td>67 cm</td><td>75 cm</td></tr><tr><td><b>3XL</b></td><td>70 cm</td><td>78 cm</td></tr>
+</tbody></table>
+<div class="measure"><div><b>العرض:</b> قِس من تحت الإبط إلى تحت الإبط والجاكيت مفرود.</div><div><b>الطول:</b> قِس من أعلى الكتف إلى الحافة السفلية للجاكيت.</div></div>
+<p class="note">مهم: افرد جاكيت مشابه على سطح مستوٍ من غير شد، وقارن القياسات بالجدول. قد يحدث اختلاف بسيط بمقدار 1–2 سم بسبب القياس اليدوي أو الإنتاج. لو بين مقاسين، يُفضّل اختيار المقاس الأكبر لراحة أكثر.</p></div></section>
+<section id="booking"><div class="heading"><h2>احجز جاكيت التخرج</h2><p>اختار الباكدج المناسب واملأ بياناتك</p></div>
+<div class="panel"><form id="bookingForm">
+<div class="field"><label for="name">الاسم بالكامل *</label><input id="name" required placeholder="اكتب اسمك بالكامل"></div>
+<div class="field"><label for="phone">رقم الموبايل *</label><input id="phone" required inputmode="tel" placeholder="01xxxxxxxxx"></div>
+<div class="field"><label for="student">Student ID (اختياري)</label><input id="student" placeholder="رقمك الجامعي"></div>
+<div class="field"><label for="sizeChoice">المقاس *</label><select id="sizeChoice" required><option value="">اختار المقاس</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>2XL</option><option>3XL</option></select></div>
+<div class="field full"><label>اختار الباكدج *</label><div class="price-options">
+<label class="price-option"><input type="radio" name="package" value="650" data-label="Baseball فقط" checked> Baseball فقط <span class="price">650 جنيه</span></label>
+<label class="price-option"><input type="radio" name="package" value="800" data-label="Baseball + T-shirt"> Baseball + T-shirt <span class="price">800 جنيه</span></label>
+</div></div>
+<div class="field"><label for="qty">الكمية *</label><select id="qty"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></div>
+<div class="field"><label for="payment">طريقة الدفع *</label><select id="payment"><option>Instapay</option><option>Vodafone Cash</option></select></div>
+<div class="field full"><div class="total"><span>الإجمالي</span><span id="total">650 جنيه</span></div></div>
+<div class="field full"><div class="paybox"><b>Instapay:</b> 01091794663 <button type="button" class="copy" data-copy="01091794663">نسخ الرقم</button><br><b>Vodafone Cash:</b> 01091794663 <button type="button" class="copy" data-copy="01091794663">نسخ الرقم</button><br><span class="note">حوّل المبلغ على الرقم المناسب، واحتفظ بإثبات التحويل لإرساله لمسؤول الحجوزات.</span></div></div>
+<div class="field full"><label for="notes">ملاحظات (اختياري)</label><input id="notes" placeholder="أي تفاصيل إضافية"></div>
+<button class="submit" type="submit" id="submitBtn">تأكيد بيانات الحجز</button></form><div class="notice" id="notice"></div></div></section>
+</main><footer>AIU · FACULTY OF PHARMACY · CLASS OF 2027<br>Made for our graduation journey 💙</footer>
+<script>
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyQfmwpVQeayBVYRnE7md6iBGQTJSPfLp_cqpTxb_8-F10NPR4A401MngcvkhiLZUsW/exec';
+
+const priceInputs=[...document.querySelectorAll('input[name="package"]')],
+      qty=document.getElementById('qty'),
+      total=document.getElementById('total'),
+      form=document.getElementById('bookingForm'),
+      submitBtn=document.getElementById('submitBtn'),
+      notice=document.getElementById('notice');
+
+function updateTotal(){
+  const p=Number(priceInputs.find(x=>x.checked).value),
+        q=Number(qty.value);
+  total.textContent=(p*q).toLocaleString('en-US')+' جنيه';
+}
+priceInputs.forEach(x=>x.addEventListener('change',updateTotal));
+qty.addEventListener('change',updateTotal);
+
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>{
+  navigator.clipboard.writeText(b.dataset.copy).then(()=>{
+    const old=b.textContent;
+    b.textContent='تم النسخ ✓';
+    setTimeout(()=>b.textContent=old,1400);
+  }).catch(()=>alert(b.dataset.copy));
+}));
+
+form.addEventListener('submit', async e=>{
+  e.preventDefault();
+  const pkg=priceInputs.find(x=>x.checked),
+        q=Number(qty.value),
+        id='AIU27-'+Math.random().toString(36).slice(2,7).toUpperCase();
+
+  const d={
+    bookingId:id,
+    name:document.getElementById('name').value.trim(),
+    phone:document.getElementById('phone').value.trim(),
+    studentId:document.getElementById('student').value.trim(),
+    size:document.getElementById('sizeChoice').value,
+    package:pkg.dataset.label,
+    unitPrice:Number(pkg.value),
+    quantity:q,
+    total:Number(pkg.value)*q,
+    payment:document.getElementById('payment').value,
+    notes:document.getElementById('notes').value.trim()
+  };
+
+  submitBtn.disabled=true;
+  submitBtn.textContent='جاري إرسال الحجز...';
+  notice.style.display='none';
+  notice.classList.remove('error');
+
+  try{
+    await fetch(SCRIPT_URL,{
+      method:'POST',
+      mode:'no-cors',
+      headers:{'Content-Type':'text/plain;charset=utf-8'},
+      body:JSON.stringify(d)
+    });
+
+    notice.style.display='block';
+    notice.innerHTML='<b>تم تسجيل حجزك بنجاح! ✓</b><br>رقم الحجز: <b>'+id+'</b><br>الباكدج: '+d.package+'<br>المقاس: '+d.size+' · الكمية: '+q+'<br>الإجمالي: '+d.total+' جنيه<br><small>تم إرسال البيانات إلى مسؤول الحجوزات.</small><br><button class="copy" type="button" id="copySummary" style="margin-top:8px">نسخ ملخص الحجز</button>';
+
+    document.getElementById('copySummary').onclick=()=>{
+      const summary='حجز جاكيت AIU Pharmacy 2027\nرقم الحجز: '+id+'\nالاسم: '+d.name+'\nالموبايل: '+d.phone+'\nالمقاس: '+d.size+'\nالباكدج: '+d.package+'\nالكمية: '+q+'\nالإجمالي: '+d.total+' جنيه';
+      navigator.clipboard.writeText(summary)
+        .then(()=>document.getElementById('copySummary').textContent='تم النسخ ✓')
+        .catch(()=>alert(summary));
+    };
+
+    form.reset();
+    updateTotal();
+  }catch(err){
+    notice.style.display='block';
+    notice.classList.add('error');
+    notice.innerHTML='<b>تعذر إرسال الحجز تلقائياً.</b><br>تأكد من الاتصال بالإنترنت أو فتح الموقع من رابط HTTPS بعد رفعه.';
+  }finally{
+    submitBtn.disabled=false;
+    submitBtn.textContent='تأكيد بيانات الحجز';
+  }
+});
+
+updateTotal();
+</script></body></html>
